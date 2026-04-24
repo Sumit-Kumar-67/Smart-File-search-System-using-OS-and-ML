@@ -68,25 +68,7 @@ python app.py
 
 ---
 
-## Project structure
 
-
-SmartFileSearch/
-├── config.py       — central settings (ROOT_DIR, thresholds, paths)
-├── scanner.py      — OS file system scanning (os.walk, os.stat)
-├── extractor.py    — emphasised text extraction per file format
-├── vectoriser.py   — TF-IDF algorithm from scratch
-├── indexer.py      — offline indexing pipeline
-├── searcher.py     — cosine similarity + heap top-K search
-├── app.py          — Tkinter desktop GUI
-├── requirements.txt
-└── index/          — auto-created
-    ├── vectors.txt     — plain-text TF-IDF vector store
-    ├── vocabulary.json — learned TF-IDF vocabulary and IDF weights
-    └── metadata.json   — file metadata (path, name, size, modified)
-
-
----
 
 ## Supported file formats
 
