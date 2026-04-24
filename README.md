@@ -69,7 +69,6 @@ python app.py
 ---
 
 
-
 ## Supported file formats
 
 | Format | Emphasised text detected |
