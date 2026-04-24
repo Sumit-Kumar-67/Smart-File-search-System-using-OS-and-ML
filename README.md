@@ -1,6 +1,6 @@
 # Smart File Search
 
-Semantic file search using **custom TF-IDF vectorisation** and **cosine similarity search** — no FAISS, no sentence-transformers, no scikit-learn. Every algorithm written from scratch in pure Python.
+Semantic file search using **custom TF-IDF vectorisation** and **cosine similarity search** . Every algorithm written from scratch in pure Python.
 
 ---
 
